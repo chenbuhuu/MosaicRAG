@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+.env
+.env.*
+/key.txt
+*.log
+/cache/
+/outputs/
+/data/*
+!/data/AmbigDocs_sample_ids.txt
